@@ -1,0 +1,29 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Operating system & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Patient medical imaging & exported research datasets (HIPAA / Ethical compliance)
+*.dcm
+*.dicom
+*.nrrd
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+*.stl
+*.vtk
+*.vtp
+*.obj
+*.ply
+*.mrml
+*.mrb
+*.xlsx
+*.csv
